@@ -1,0 +1,22 @@
+{
+    "name": "backend-course",
+    "version": "1.0.0",
+    "description": "Backend Course Assignment 2 - Node.js Core Modules & HTTP CRUD Operations",
+    "main": "assignment2.js",
+    "scripts": {
+        "start": "node assignment2.js",
+        "bonus": "node bonus.js",
+        "test": "node test.js"
+    },
+    "keywords": [
+        "nodejs",
+        "fs",
+        "path",
+        "streams",
+        "http",
+        "crud",
+        "bonus"
+    ],
+    "author": "",
+    "license": "ISC"
+}
